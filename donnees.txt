@@ -1,0 +1,8 @@
+SCOOTERS
+1,Yamaha,120.0,true,true
+2,Honda,45.0,true,true
+3,Peugeot,300.0,true,false
+4,Piaggio,0.0,true,true
+5,Kymco,0.0,false,true
+CLIENTS
+12,MAMBO,23,3
